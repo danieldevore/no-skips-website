@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var rosterArtists = {
     'daniel-devore': {
       name: 'Daniel DeVore',
-      bio: 'Daniel DeVore writes stripped-back, atmospheric songs that sit somewhere between folk confession and quiet devotion — in the lineage of Joshua Slone and Bon Iver, built for close listening.',
+      bio: 'Daniel DeVore writes stripped-back, atmospheric songs built for close listening. Fans of Bon Iver will feel right at home.',
       photo: 'assets/photos/daniel-devore.jpg',
       photoClass: 'wheat',
       url: 'artists/daniel-devore.html'
