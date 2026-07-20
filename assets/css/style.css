@@ -516,13 +516,14 @@ p {
   margin-bottom: 24px;
 }
 
-/* Platform icons: graphite at rest, Cobalt on hover (one blue per element) */
+/* Platform icons: graphite at rest, Cobalt on hover (one blue per element).
+   Sits directly below the artist name, before the bio. */
 .artist-links {
   display: flex;
   gap: 22px;
   align-items: center;
   flex-wrap: wrap;
-  margin: 28px 0 40px;
+  margin: 0 0 36px;
 }
 
 .artist-links a {
