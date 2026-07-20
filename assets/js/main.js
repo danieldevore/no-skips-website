@@ -136,12 +136,13 @@ document.addEventListener('DOMContentLoaded', function () {
     'daniel-devore': {
       name: 'Daniel DeVore',
       bio: 'Daniel DeVore writes stripped-back, atmospheric songs that sit somewhere between folk confession and quiet devotion — in the lineage of Joshua Slone and Bon Iver, built for close listening.',
+      photo: 'assets/photos/daniel-devore.jpg',
       photoClass: 'wheat',
       url: 'artists/daniel-devore.html'
     },
     'adrian-watkins': {
       name: 'Adrian Watkins',
-      bio: 'Adrian Watkins is a singer, songwriter, producer, and multi-instrumentalist blending Americana storytelling with heart-wrenching R&B vocal control.',
+      bio: 'Adrian Watkins is a singer, songwriter, producer, and multi-instrumentalist blending Americana storytelling with perfectly placed vocals.',
       photo: 'assets/photos/adrian-watkins.jpg',
       photoClass: 'lightblue',
       url: 'artists/adrian-watkins.html'
