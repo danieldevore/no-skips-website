@@ -7,25 +7,25 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://noskps.com/roster.html</loc>
+    <loc>https://noskps.com/roster</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://noskps.com/about.html</loc>
+    <loc>https://noskps.com/about</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://noskps.com/artists/daniel-devore.html</loc>
+    <loc>https://noskps.com/artists/daniel-devore</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://noskps.com/artists/adrian-watkins.html</loc>
+    <loc>https://noskps.com/artists/adrian-watkins</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
